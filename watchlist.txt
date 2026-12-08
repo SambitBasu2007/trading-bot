@@ -1,0 +1,11 @@
+# One symbol per line. Lines starting with # are ignored.
+# Indian NSE stocks end in .NS, BSE in .BO. US stocks have no ending.
+RELIANCE.NS
+TCS.NS
+INFY.NS
+HDFCBANK.NS
+ICICIBANK.NS
+SBIN.NS
+AAPL
+MSFT
+NVDA
